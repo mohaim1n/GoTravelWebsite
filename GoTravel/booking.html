@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoTravel | Booking</title>
+  <link rel="icon" type="image/png" href="pictures/logo 1.png">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+<div data-role="page" id="bookingPage">
+  <div class="hero-section small-hero text-white text-center">
+    <img src="pictures/background 2.jpg" class="hero-bg" alt="Booking background">
+    <div class="hero-overlay"></div>
+    <div class="hero-text">
+      <h2 class="fw-bold">Plan Your Next Adventure</h2>
+    </div>
+  </div>
+
+  <div class="container my-4">
+    <form id="bookingForm" class="p-4 shadow rounded bg-light">
+      <div class="mb-3">
+        <label for="fullname" class="form-label">Full Name</label>
+        <input id="fullname" type="text" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="email" class="form-label">Email</label>
+        <input id="email" type="email" class="form-control" required>
+      </div>
+
+      <div class="mb-3">
+        <label for="destination" class="form-label">Destination</label>
+        <select id="destination" class="form-select" required>
+          <option value="">Select destination</option>
+          <option value="New York">New York, USA</option>
+          <option value="Bali">Bali, Indonesia</option>
+          <option value="Kuala Lumpur">Kuala Lumpur, Malaysia</option>
+          <option value="Japan">Tokyo, Japan</option>
+        </select>
+      </div>
+
+      <div class="mb-3">
+        <label for="travelDate" class="form-label">Travel Date</label>
+        <input id="travelDate" type="date" class="form-control" required>
+      </div>
+
+      <button type="submit" class="btn btn-primary w-100">Confirm Booking</button>
+    </form>
+  </div>
+</div>
+
+</body>
+</html>

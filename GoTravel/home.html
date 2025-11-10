@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GoTravel | Home</title>
+  <link rel="icon" type="image/png" href="pictures/logo 1.png">
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+
+<div data-role="page" id="homePage">
+
+  <!-- Hero Section -->
+  <div class="hero-section small-hero text-center text-white d-flex align-items-center justify-content-center flex-column">
+    <img src="pictures/background 2.jpg" class="hero-bg" alt="Hero background">
+    <div class="hero-overlay"></div>
+    <div class="hero-text">
+      <h1 class="display-6 fw-bold">Explore The World With GoTravel</h1>
+      <p class="lead">Discover, book, and go – all in one mobile app.</p>
+      <div class="d-grid gap-3 mt-4 mx-auto" style="max-width: 300px;">
+        <a href="gallery.html" class="btn btn-outline-light btn-lg">View Destinations</a>
+        <a href="booking.html" class="btn btn-light btn-lg">Book Your Trip</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top Destinations -->
+  <div class="container my-5 text-center">
+    <h2 class="fw-bold mb-4">Top Travel Destinations</h2>
+    <div class="row g-4 justify-content-center">
+
+        <!-- New York -->
+        <div class="col-md-3">
+            <div class="destination" data-country="New York">
+                <div class="slideshow">
+                    <img src="pictures/NYC 1.jpg" alt="New York 1">
+                    <img src="pictures/NYC 2.jpg" alt="New York 2">
+                </div>
+                <h5 class="mt-2">New York</h5>
+                <button class="btn btn-primary book-btn mt-2" data-dest="New York">Book Now</button>
+            </div>
+        </div>
+
+        <!-- Bali -->
+        <div class="col-md-3">
+            <div class="destination" data-country="Bali">
+                <div class="slideshow">
+                    <img src="pictures/BALI 1.jpg" alt="Bali 1">
+                    <img src="pictures/BALI 2.jpg" alt="Bali 2">
+                </div>
+                <h5 class="mt-2">Bali</h5>
+                <button class="btn btn-primary book-btn mt-2" data-dest="Bali">Book Now</button>
+            </div>
+        </div>
+
+        <!-- Kuala Lumpur -->
+        <div class="col-md-3">
+            <div class="destination" data-country="Kuala Lumpur">
+                <div class="slideshow">
+                    <img src="pictures/KL 1.jpg" alt="KL 1">
+                    <img src="pictures/KL 2.jpg" alt="KL 2">
+                </div>
+                <h5 class="mt-2">Kuala Lumpur</h5>
+                <button class="btn btn-primary book-btn mt-2" data-dest="Kuala Lumpur">Book Now</button>
+            </div>
+        </div>
+
+        <!-- Japan -->
+        <div class="col-md-3">
+            <div class="destination" data-country="Japan">
+                <div class="slideshow">
+                    <img src="pictures/JAPAN 1.jpg" alt="Japan 1">
+                    <img src="pictures/JAPAN 2.jpg" alt="Japan 2">
+                </div>
+                <h5 class="mt-2">Japan</h5>
+                <button class="btn btn-primary book-btn mt-2" data-dest="Japan">Book Now</button>
+            </div>
+        </div>
+
+    </div>
+  </div>
+
+</div>
+</body>
+</html>
